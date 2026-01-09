@@ -74,9 +74,9 @@ node node app/static/Build_Game/serveur.js
 
 ## Équipe
 
-Redwan Omari (chef de projet)
-Moqim Ghizlan (vice chef de projet)
-Axel Tarrou
-Pierre Girault
-Bilal Essalak
-Valentin Labbe
+- Redwan Omari (chef de projet)
+- Moqim Ghizlan (vice chef de projet)
+- Axel Tarrou
+- Pierre Girault
+- Bilal Essalak
+- Valentin Labbe
